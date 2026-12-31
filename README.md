@@ -131,7 +131,7 @@ Voyage, ни сеть не нужны. Сам `voyageai` при этом не и
 
 ## Связь с проектом «Внедрение ИИ в МОЙ_БАНК»
 
-В основном проекте ([pilot-kvant-faberge](https://github.com/shipunovvad/pilot-kvant-faberge))
+В основном проекте ([AI_project_myBank](https://github.com/shipunovvad/AI_project_myBank))
 своя, независимая реализация RAG v1 для документов — `doc_rag.py` (чанки по абзацам и
 пунктам с номерами строк, TF-IDF, косинус, цитаты `[источник: файл, строки X–Y]`).
 Этот репозиторий — отдельный учебный артефакт и в него не входит.
